@@ -1,0 +1,1 @@
+import{t}from"./ascii-aircraft.Dz7UXayc.js";var e=new URLSearchParams(location.search).get(`theme`)===`day`?`day`:`night`;document.documentElement.dataset.theme=e,t({canvas:document.querySelector(`canvas`),palettes:{night:{ink:`#f2a93b`,glow:.16,lights:!0},day:{ink:`#1d2430`,glow:0,lights:!1}},theme:e,reducedMotion:!0,fontFamily:`"Atkinson Hyperlegible Mono"`});

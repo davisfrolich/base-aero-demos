@@ -1,0 +1,1 @@
+import{n as e}from"./conversion-scene.D70PwzUy.js";e(document.querySelector(`canvas`),{line:`#a9bccb`,highlight:`#c9d36a`},{centered:new URLSearchParams(location.search).has(`centered`)}).setProgress(Number(new URLSearchParams(location.search).get(`p`)??7));

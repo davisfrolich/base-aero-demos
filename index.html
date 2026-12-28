@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BASE website: templates and the finished site</title>
+<meta name="description" content="Four homepage templates and the finished six-page site for BASE Aircraft Leasing &amp; Management.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BASE website: templates and the finished site">
+<meta property="og:description" content="Four homepage templates and the finished six-page site for BASE Aircraft Leasing &amp; Management.">
+<meta property="og:url" content="https://davisfrolich.github.io/base-aero-demos/">
+<meta property="og:image" content="https://davisfrolich.github.io/base-aero-demos/site/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/base-aero-demos/site/favicon.svg">
+<style>
+  @font-face { font-family: Spectral; src: url(/base-aero-demos/site/fonts/spectral/spectral-300.woff2) format("woff2"); font-weight: 300; font-display: swap; }
+  @font-face { font-family: "Hanken Grotesk"; src: url(/base-aero-demos/site/fonts/hanken/hanken-grotesk-var.woff2) format("woff2"); font-weight: 300 600; font-display: swap; }
+  :root { --ground: #f6f6f4; --ink: #161616; --ink-2: #5c5c58; --rule: #d6d6d2; --sans: "Hanken Grotesk", sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 300 1.125rem/1.5 Spectral, serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 64rem; padding: 4.5rem 40px 5rem 72px; }
+  .logo { display: block; width: 6.2rem; color: var(--ink); }
+  .logo svg { display: block; width: 100%; height: auto; }
+  h1 { margin: 5rem 0 0; max-width: 18em; font-weight: 300; font-size: clamp(1.875rem, 3vw, 2.5rem); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+  .lead { margin: 1.25rem 0 0; max-width: 34em; color: var(--ink-2); }
+  section { margin-top: 5.5rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 2.5rem; }
+  h2 { margin: 0; font-weight: 300; font-size: 1.625rem; line-height: 1.15; }
+  .note { margin: 0.75rem 0 0; font: 400 0.8125rem/1.5 var(--sans); color: var(--ink-2); max-width: 22em; }
+  ol { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule); }
+  li { border-top: 1px solid var(--rule); }
+  li a { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr) auto; gap: 0 1rem; align-items: baseline; padding: 1rem 0; color: inherit; text-decoration: none; }
+  li a:hover .name { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+  a:focus-visible { outline: 1px solid var(--ink); outline-offset: 4px; }
+  .num, .addr, .what { font: 400 0.8125rem/1.5 var(--sans); color: var(--ink-2); }
+  .num { font-variant-numeric: tabular-nums; }
+  .name { font-size: 1.25rem; }
+  .what { grid-column: 2 / 3; margin-top: 0.2rem; }
+  .addr { grid-row: 1; grid-column: 3; font-variant-numeric: tabular-nums; }
+  .chosen { margin-left: 0.6rem; font: 500 0.75rem/1 var(--sans); color: var(--ink); border-bottom: 1px solid var(--ink); }
+  footer { margin-top: 6rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); font: 400 0.8125rem/1.6 var(--sans); color: var(--ink-2); max-width: 46rem; }
+  footer p { margin: 0 0 0.4rem; }
+  @media (max-width: 760px) {
+    main { padding: 2.5rem 18px 4rem 24px; }
+    h1 { margin-top: 3.5rem; }
+    section { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 4rem; }
+    li a { grid-template-columns: 1.75rem minmax(0, 1fr); }
+    .addr { grid-row: auto; grid-column: 2; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <span class="logo" aria-label="BASE Aircraft Leasing &amp; Management LLC" role="img"><svg class="base-logo__mark" viewBox="-8 0 347.1 100" style="aspect-ratio:347.1/100" data-astro-cid-tcpqpzu5><defs data-astro-cid-tcpqpzu5><clipPath id="logo-clip-8-13-n" data-astro-cid-tcpqpzu5><rect x="-8" y="0" width="347.1" height="100" data-astro-cid-tcpqpzu5></rect></clipPath></defs><g clip-path="url(#logo-clip-8-13-n)" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="6" stroke-linecap="butt" data-astro-cid-tcpqpzu5><path d="M4 48H49A13 13 0 0 0 62 35V17A13 13 0 0 0 49 4H4V96H53A13 13 0 0 0 66 83V61A13 13 0 0 0 53 48H4" data-astro-cid-tcpqpzu5></path><path d="M81.55 104L128.55 3.2L175.56 104" data-astro-cid-tcpqpzu5></path><path d="M98.8 67H158.3" data-astro-cid-tcpqpzu5></path><path d="M257.1 4H204.1A13 13 0 0 0 191.1 17V35A13 13 0 0 0 204.1 48H240.1A13 13 0 0 1 253.1 61V83A13 13 0 0 1 240.1 96H187.1" data-astro-cid-tcpqpzu5></path><path d="M331.1 4H277.1V96H331.1" data-astro-cid-tcpqpzu5></path><path d="M277.1 48H324.1" data-astro-cid-tcpqpzu5></path></g></svg></span>
+
+  <h1>The BASE Aircraft website: four homepage templates and the finished site.</h1>
+  <p class="lead">We built four homepage directions, compared them, and chose Airframe. The finished site is built on it, at the live site's six addresses.</p>
+
+  <section aria-labelledby="h-templates">
+    <div>
+      <h2 id="h-templates">Homepage templates</h2>
+      <p class="note">Each is a complete homepage in its own visual direction. Scroll each one to the end: most of the motion is tied to scrolling.</p>
+    </div>
+    <ol>
+      <li><a href="/base-aero-demos/templates/1"><span class="num">1</span><span class="name">Night Ops</span><span class="what">A text-character aircraft on an almost empty screen, with a day and night view.</span><span class="addr">/1</span></a></li>
+      <li><a href="/base-aero-demos/templates/2"><span class="num">2</span><span class="name">Conversion</span><span class="what">A passenger jet becomes a freighter, told step by step as you scroll.</span><span class="addr">/2</span></a></li>
+      <li><a href="/base-aero-demos/templates/3"><span class="num">3</span><span class="name">Global Desk</span><span class="what">A dotted world map, world clocks and an index of services.</span><span class="addr">/3</span></a></li>
+      <li><a href="/base-aero-demos/templates/4"><span class="num">4</span><span class="name">Airframe<span class="chosen">Chosen</span></span><span class="what">Large, close-cropped black-and-white photographs and quiet type.</span><span class="addr">/4</span></a></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-site">
+    <div>
+      <h2 id="h-site">The finished site</h2>
+      <p class="note">Airframe, built out to six pages. The contact form is not connected yet, and one photo on Conversions is still needed.</p>
+    </div>
+    <ol>
+      <li><a href="/base-aero-demos/site/"><span class="num">1</span><span class="name">Home</span><span class="addr">/</span></a></li>
+      <li><a href="/base-aero-demos/site/about-base"><span class="num">2</span><span class="name">Company</span><span class="addr">/about-base</span></a></li>
+      <li><a href="/base-aero-demos/site/sales-leasing"><span class="num">3</span><span class="name">Sales and leasing</span><span class="addr">/sales-leasing</span></a></li>
+      <li><a href="/base-aero-demos/site/technical-edge"><span class="num">4</span><span class="name">Conversions</span><span class="addr">/technical-edge</span></a></li>
+      <li><a href="/base-aero-demos/site/aircraft-pre-purchase-inspections"><span class="num">5</span><span class="name">Inspections</span><span class="addr">/aircraft-pre-purchase-inspections</span></a></li>
+      <li><a href="/base-aero-demos/site/contact"><span class="num">6</span><span class="name">Contact</span><span class="addr">/contact</span></a></li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>A preview for review. The pages are kept out of search results, and the contact form does not send.</p>
+    <p>The photographs show other organizations' aircraft and hangars, not BASE projects. Credits are in each page's footer.</p>
+  </footer>
+</main>
+</body>
+</html>

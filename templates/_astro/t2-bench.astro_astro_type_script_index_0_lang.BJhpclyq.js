@@ -1,0 +1,1 @@
+import{n}from"./conversion-scene.D70PwzUy.js";var t=performance.now(),e=n(document.querySelector(`canvas`),{line:`#a9bccb`,highlight:`#c9d36a`}),r=performance.now()-t;requestAnimationFrame(()=>{e.benchmark(20);let n=e.benchmark(140);document.title=`build=${r.toFixed(0)}ms ms/frame=${n.toFixed(2)} size=${innerWidth}x${innerHeight} dpr=${devicePixelRatio}`});

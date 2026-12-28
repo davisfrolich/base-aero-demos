@@ -1,0 +1,1 @@
+import{t as e}from"./dot-map.xngTu-dV.js";e(document.querySelector(`canvas`),{k:6,x0:0,width:2160,height:708},{day:`#9aa39b`,night:`#646e6a`,shade:`28 35 37`},new Date,{night:!1});
